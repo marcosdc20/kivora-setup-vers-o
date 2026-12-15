@@ -1,11 +1,11 @@
-{
-  "version": "1.0.0",
-  "notes": "KIVORA SOFT v1.0.0 (Versão Oficial de Certificação AGT)\n- Certificado AGT n.º FE/387/AGT/2026\n- Sistema de faturação em conformidade com o Decreto Presidencial n.º 71/25 e CIVA (AGT Angola)\n- Suporte completo às 5 modalidades oficiais SAF-T (AO): Faturação (F), Inventário Circular 05/2026 (INV), Contabilidade PGC-AO (C), Aquisições (A) e Autofacturação (S)\n- Módulo de Restauração: controlo opcional de envio à Cozinha (KDS) — Automático, Só Pratos (sem bebidas) ou Venda em Mesa Independente (Manual)\n- Blindagem Zero-Flicker e proteção anti-reset em todos os modais e formulários do ecossistema (Bancos, Faturação, Stock Multi-Artigo, Produtos, Clientes, Fornecedores, Armazéns, RH, CRM, Oficina e Definições)\n- Cadastro de Bancos resiliente para todos os parceiros com auto-reparação de colunas SQLite e sincronização em tempo real do IBAN\n- Reparação nativa dos triggers SQLite de movimentações financeiras e geração sequencial de cartões de fidelidade\n- Isenção e tributação nula obrigatória (0.00%) em Regime Simplificado e Regime de Exclusão\n- Central de Relatórios Enterprise (PDF Executivo, Excel, CSV, Impressão), Auditoria por Atendente, Curva ABC e Aging de Clientes\n- Módulo de ponto de venda (POS), SAF-T (AO) e motor fiscal nativo",
-  "pub_date": "2026-12-14T20:01:14.223Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTR20vNlFkQmFSeVVoMVlJSzU3OGp5UnIyTWo1SVRTMExGTmVmZEtIeVF2SFMvOVA4aFl3UW5RZWptczQyOGZQMWdhZnpnbkJBYzZDWElzNTNWbmMzSHgwQTZLTjNsVWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc4NDczCWZpbGU6S0lWT1JBIFNPRlRfMS4wLjBfeDY0LXNldHVwLmV4ZQppZXhWdTFqaVlmSUJyU3VVeHk5NWkxQXkycHh5NEJYYWUvN2h3RnJrNnpDcGU4NkhyOFhLdEhZSzZtc3VacXlnYXFmQ0NmY1RBSjZTczV1engyV2NEUT09Cg==",
-      "url": "https://github.com/marcosdc20/kivora-setup-vers-o/raw/main/KIVORA%20SOFT_1.0.0_x64-setup.exe"
-    }
-  }
+﻿{
+    "version":  "1.0.0",
+    "notes":  "KIVORA SOFT v1.0.0 (VersÃ£o Oficial de CertificaÃ§Ã£o AGT)\n- Certificado AGT n.Âº FE/387/AGT/2026\n- Sistema de faturaÃ§Ã£o em conformidade com o Decreto Presidencial n.Âº 71/25 e CIVA (AGT Angola)\n- Suporte completo Ã s 5 modalidades oficiais SAF-T (AO): FaturaÃ§Ã£o (F), InventÃ¡rio Circular 05/2026 (INV), Contabilidade PGC-AO (C), AquisiÃ§Ãµes (A) e AutofacturaÃ§Ã£o (S)\n- MÃ³dulo de RestauraÃ§Ã£o: controlo opcional de envio Ã  Cozinha (KDS) â€” AutomÃ¡tico, SÃ³ Pratos (sem bebidas) ou Venda em Mesa Independente (Manual)\n- Blindagem Zero-Flicker e proteÃ§Ã£o anti-reset em todos os modais e formulÃ¡rios do ecossistema (Bancos, FaturaÃ§Ã£o, Stock Multi-Artigo, Produtos, Clientes, Fornecedores, ArmazÃ©ns, RH, CRM, Oficina e DefiniÃ§Ãµes)\n- Cadastro de Bancos resiliente para todos os parceiros com auto-reparaÃ§Ã£o de colunas SQLite e sincronizaÃ§Ã£o em tempo real do IBAN\n- ReparaÃ§Ã£o nativa dos triggers SQLite de movimentaÃ§Ãµes financeiras e geraÃ§Ã£o sequencial de cartÃµes de fidelidade\n- IsenÃ§Ã£o e tributaÃ§Ã£o nula obrigatÃ³ria (0.00%) em Regime Simplificado e Regime de ExclusÃ£o\n- Central de RelatÃ³rios Enterprise (PDF Executivo, Excel, CSV, ImpressÃ£o), Auditoria por Atendente, Curva ABC e Aging de Clientes\n- MÃ³dulo de ponto de venda (POS), SAF-T (AO) e motor fiscal nativo",
+    "pub_date":  "2026-12-15T02:21:50.521Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTR20vNlFkQmFSeVNrcEp3dGdJVzEzWG5zc1V0S0RKcHhrTENOZm9vSnRWSm5rRHlEOW54NTdLOER2UWNieDhXWUtlWFdQZ1R1dVVUWkhqbkZhSzFEN2VDb1NSRnRZWEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAxMzAyCWZpbGU6S0lWT1JBIFNPRlRfMS4wLjBfeDY0LXNldHVwLmV4ZQpZN1ZQN3VzaFlLMzJwUXFFdXRXclYyR3hMQ3dLUjBVN2pZbkFLaWVQb0VoVkhaSVV6TWpaV21rK0pOcFdWVEU2THpuRG51eUNrb2swayt6L3JIdWZDZz09Cg==",
+                                             "url":  "https://github.com/marcosdc20/kivora-setup-vers-o/raw/main/KIVORA%20SOFT_1.0.0_x64-setup.exe"
+                                         }
+                  }
 }
